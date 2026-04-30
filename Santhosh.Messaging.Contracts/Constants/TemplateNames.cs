@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace Santhosh.Messaging.Contracts.Constants
 {
+    /// TemplateNames class defines constant strings that represent the names of email and SMS templates used in the messaging system.
     public static class EmailTemplateNames
     {
         // Define constants for email template names
